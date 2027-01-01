@@ -1,21 +1,98 @@
-MIT License
+================================================================================
+PROPRIETARY SOFTWARE LICENSE AGREEMENT (ALL RIGHTS RESERVED)
+ЛИЦЕНЗИОННОЕ СОГЛАШЕНИЕ НА ПРОПРИЕТАРНОЕ ПРОГРАММНОЕ ОБЕСПЕЧЕНИЕ
+================================================================================
 
-Copyright (c) 2026 syskonfeti
+Copyright (c) 2027 syskonfeti (konfeti). All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+--------------------------------------------------------------------------------
+[ENGLISH]
+--------------------------------------------------------------------------------
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. OWNERSHIP & INTELLECTUAL PROPERTY
+This software suite ("Launcher RF Online", "Helper RF Online", and "Helper Remote"
+for Android), including all compiled executables (.exe), libraries (.dll),
+Android packages (.apk), user interface designs, icons, visual layouts, and
+associated documentation (collectively, the "Software"), is the exclusive
+intellectual property of the author, syskonfeti (konfeti).
 
+2. GRANT OF LIMITED LICENSE
+The author grants you a personal, non-exclusive, non-transferable, revocable
+license to download and run the official unmodified compiled binaries solely for
+your own personal, non-commercial use.
+
+3. STRICT RESTRICTIONS
+Without prior explicit written permission from the author, you are strictly
+prohibited from:
+  a) Copying, cloning, mirroring, or redistributing the Software (or any part
+     thereof) on third-party websites, forums, file-sharing platforms, or
+     social networks;
+  b) Selling, renting, leasing, sublicensing, or using the Software for any
+     commercial purposes, including paid boosting, RMT services, or bundling
+     with paid products;
+  c) Decompiling, disassembling, reverse engineering, unpacking, or attempting
+     to derive the source code, algorithms, or network protocols of the Software;
+  d) Modifying, patching, translating, or creating derivative works based on the
+     Software or its visual assets;
+  e) Removing or altering any copyright notices, branding, or attribution within
+     the Software.
+
+4. TERMINATION
+This license is effective until terminated. Your rights under this license will
+terminate automatically without notice if you fail to comply with any of its
+terms. Upon termination, you must cease all use of the Software and destroy all
+copies in your possession.
+
+5. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT,
+INCIDENTAL, OR CONSEQUENTIAL DAMAGES, INCLUDING BUT NOT LIMITED TO DATA LOSS,
+SYSTEM ISSUES, OR GAME ACCOUNT RESTRICTIONS ARISING FROM THE USE OF THE SOFTWARE.
+
+--------------------------------------------------------------------------------
+[РУССКИЙ]
+--------------------------------------------------------------------------------
+
+1. АВТОРСКИЕ ПРАВА И ИНТЕЛЛЕКТУАЛЬНАЯ СОБСТВЕННОСТЬ
+Данный программный комплекс («Launcher RF Online», «Helper RF Online» и
+Android-приложение «Helper Remote»), включая все исполняемые файлы (.exe),
+библиотеки (.dll), установочные пакеты (.apk), дизайн интерфейса, графические
+элементы и сопроводительную документацию (далее — «Программное обеспечение»
+или «ПО»), является исключительной интеллектуальной собственностью автора —
+syskonfeti (konfeti).
+
+2. ПРЕДОСТАВЛЕНИЕ ОГРАНИЧЕННОЙ ЛИЦЕНЗИИ
+Автор предоставляет вам личную, неисключительную, непередаваемую и отзывную
+лицензию на загрузку и запуск официальных немодифицированных сборок ПО
+исключительно для личного некоммерческого использования.
+
+3. СТРОГИЕ ЗАПРЕТЫ И ОГРАНИЧЕНИЯ
+Без предварительного прямого письменного разрешения автора категорически
+запрещается:
+  а) Копировать, дублировать, создавать зеркала или распространять ПО (целиком
+     или по частям) на сторонних сайтах, форумах, файлообменниках, в Telegram-
+     каналах или социальных сетях (распространение допускается только путём
+     прямой ссылки на официальный репозиторий автора);
+  б) Продавать, сдавать в аренду, сублицензировать или использовать ПО в любых
+     коммерческих целях, включая платные услуги прокачки, RMT или включение в
+     состав платных сборок;
+  в) Декомпилировать, дизассемблировать, подвергать обратной разработке
+     (reverse engineering), распаковывать или пытаться восстановить исходный
+     код, алгоритмы и сетевые протоколы ПО;
+  г) Вносить изменения, создавать патчи, переводы или производные продукты на
+     основе ПО и элементов его интерфейса;
+  д) Удалять или изменять любые уведомления об авторских правах, логотипы и
+     упоминания автора внутри ПО.
+
+4. ПРЕКРАЩЕНИЕ ДЕЙСТВИЯ ЛИЦЕНЗИИ
+Настоящая лицензия действует до момента её прекращения. Ваши права по данной
+лицензии прекращаются автоматически без предварительного уведомления в случае
+нарушения любого из её условий. При прекращении действия лицензии вы обязаны
+немедленно прекратить использование ПО и удалить все его копии.
+
+5. ОТКАЗ ОТ ГАРАНТИЙ И ОГРАНИЧЕНИЕ ОТВЕТСТВЕННОСТИ
+ПРОГРАММНОЕ ОБЕСПЕЧЕНИЕ ПРЕДОСТАВЛЯЕТСЯ «КАК ЕСТЬ» (AS IS), БЕЗ КАКИХ-ЛИБО
+ГАРАНТИЙ, ЯВНЫХ ИЛИ ПОДРАЗУМЕВАЕМЫХ. НИ ПРИ КАКИХ ОБСТОЯТЕЛЬСТВАХ АВТОР НЕ
+НЕСЁТ ОТВЕТСТВЕННОСТИ ЗА ЛЮБЫЕ ПРЯМЫЕ ИЛИ КОСВЕННЫЕ УБЫТКИ, ВКЛЮЧАЯ ПОТЕРЮ
+ДАННЫХ, СБОИ В РАБОТЕ СИСТЕМЫ ИЛИ ОГРАНИЧЕНИЯ ИГРОВЫХ АККАУНТОВ, ВОЗНИКШИЕ В
+РЕЗУЛЬТАТЕ ИСПОЛЬЗОВАНИЯ ДАННОГО ПО.
