@@ -5,9 +5,27 @@
 **Мультиаккаунт-лаунчер, внутриигровой помощник и Android-пульт управления для RF Online**  
 *Multi-account launcher, in-game helper & Android remote controller for RF Online*
 
-[🇷🇺 Русский](#-описание-проекта) • [🇬🇧 English](#-project-overview)
+[📥 Скачать / Download](#-скачать-последнюю-версию--download-latest-release-v100) • [🇷🇺 Русский](#-описание-проекта) • [🇬🇧 English](#-project-overview)
 
 </div>
+
+---
+
+## 📥 Скачать последнюю версию / Download Latest Release (v1.0.0)
+
+<div align="center">
+
+[![Download for Windows](https://shields.io)](https://github.com)
+&nbsp;&nbsp;
+[![Download for Android](https://shields.io)](https://github.com)
+
+👉 **[Открыть страницу всех релизов / Open Releases Page](https://github.com)**
+
+</div>
+
+> **💡 Как скачать и запустить / How to Download & Run:**
+> * **Windows (ПК):** Нажмите синюю кнопку выше -> распакуйте `Launcher_Helper_RFOnline_v1.0.0.zip` в любую папку -> запустите `.exe` от имени администратора.
+> * **Android (Телефон):** Нажмите зелёную кнопку выше -> откройте скачанный файл `com.helperremote.konfeti-Signed.apk` и подтвердите установку.
 
 ---
 
@@ -22,14 +40,14 @@
 
 #### 🚀 Launcher RF Online
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5610af31-0c57-493b-84f6-e8938ba95cb6" alt="Launcher RF Online" width="80%">
+  <img src="https://github.com" alt="Launcher RF Online" width="80%">
 </p>
 
 <details>
 <summary><b>Показать настройки лаунчера, графики и журнал событий</b></summary>
 <br>
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/4dba32e2-2a00-4702-93e9-87b5f7ea9531" alt="Настройки, графика и журнал событий" width="95%">
+  <img src="https://github.com" alt="Настройки, графика и журнал событий" width="95%">
 </p>
 </details>
 
@@ -39,31 +57,31 @@
 
 | Тема 1 | Тема 2 |
 | :---: | :---: |
-| <img src="https://github.com/user-attachments/assets/55749f96-7acd-4883-a4fe-261da9441dca" alt="Тема 1"> | <img src="https://github.com/user-attachments/assets/977cac3c-b1a9-4a31-911f-4c1972c8f0f8" alt="Тема 2"> |
+| <img src="https://github.com" alt="Тема 1"> | <img src="https://github.com" alt="Тема 2"> |
 
 | Тема 3 | Тема 4 |
 | :---: | :---: |
-| <img src="https://github.com/user-attachments/assets/aec6fccb-1a11-408c-92cc-64e96dd51e2b" alt="Тема 3"> | <img src="https://github.com/user-attachments/assets/17a34a7b-3ed1-49b8-b81f-e93c61ce07bb" alt="Тема 4"> |
+| <img src="https://github.com" alt="Тема 3"> | <img src="https://github.com" alt="Тема 4"> |
 
 | Тема 5 | Тема 6 |
 | :---: | :---: |
-| <img src="https://github.com/user-attachments/assets/fcd6a3d5-d92d-4873-9ec0-b09b84d126e9" alt="Тема 5"> | <img src="https://github.com/user-attachments/assets/5daa0ed8-a300-48f9-a01c-f32ab89c3d61" alt="Тема 6"> |
+| <img src="https://github.com" alt="Тема 5"> | <img src="https://github.com" alt="Тема 6"> |
 
 </details>
 
 #### ⚡ Helper RF Online (ПК)
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/2c555739-8722-48d1-8aa0-b502118e4554" alt="Helper — Настройки" width="90%">
+  <img src="https://github.com" alt="Helper — Настройки" width="90%">
 </p>
 
 <details>
 <summary><b>Показать вкладки «Тайминги» и «Калибровка»</b></summary>
 <br>
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/26560ce7-430d-46bb-9a99-4ad7e6172313" alt="Helper — Тайминги" width="90%">
+  <img src="https://github.com" alt="Helper — Тайминги" width="90%">
 </p>
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/77d74453-1033-4f27-a07f-bdd049a3bdbf" alt="Helper — Калибровка" width="90%">
+  <img src="https://github.com" alt="Helper — Калибровка" width="90%">
 </p>
 </details>
 
@@ -71,7 +89,7 @@
 
 | Поиск и подключение к ПК | Управление, настройки и тайминги |
 | :---: | :---: |
-| <img src="https://github.com/user-attachments/assets/f402f741-ab29-4ea1-85cd-896a0a8aa307" alt="Поиск ПК"> | <img src="https://github.com/user-attachments/assets/19782f81-3042-40be-85b2-176947477854" alt="Управление с телефона"> |
+| <img src="https://github.com" alt="Поиск ПК"> | <img src="https://github.com" alt="Управление с телефона"> |
 
 ---
 
@@ -86,14 +104,14 @@ A complete suite of utilities for **RF Online (VK Play)**:
 
 #### 🚀 Launcher RF Online
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5610af31-0c57-493b-84f6-e8938ba95cb6" alt="Launcher RF Online" width="80%">
+  <img src="https://github.com" alt="Launcher RF Online" width="80%">
 </p>
 
 <details>
 <summary><b>Show launcher settings, graphics & event log</b></summary>
 <br>
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/4dba32e2-2a00-4702-93e9-87b5f7ea9531" alt="Launcher Settings & Log" width="95%">
+  <img src="https://github.com" alt="Launcher Settings & Log" width="95%">
 </p>
 </details>
 
@@ -103,31 +121,31 @@ A complete suite of utilities for **RF Online (VK Play)**:
 
 | Theme 1 | Theme 2 |
 | :---: | :---: |
-| <img src="https://github.com/user-attachments/assets/55749f96-7acd-4883-a4fe-261da9441dca" alt="Theme 1"> | <img src="https://github.com/user-attachments/assets/977cac3c-b1a9-4a31-911f-4c1972c8f0f8" alt="Theme 2"> |
+| <img src="https://github.com" alt="Theme 1"> | <img src="https://github.com" alt="Theme 2"> |
 
 | Theme 3 | Theme 4 |
 | :---: | :---: |
-| <img src="https://github.com/user-attachments/assets/aec6fccb-1a11-408c-92cc-64e96dd51e2b" alt="Theme 3"> | <img src="https://github.com/user-attachments/assets/17a34a7b-3ed1-49b8-b81f-e93c61ce07bb" alt="Theme 4"> |
+| <img src="https://github.com" alt="Theme 3"> | <img src="https://github.com" alt="Theme 4"> |
 
 | Theme 5 | Theme 6 |
 | :---: | :---: |
-| <img src="https://github.com/user-attachments/assets/fcd6a3d5-d92d-4873-9ec0-b09b84d126e9" alt="Theme 5"> | <img src="https://github.com/user-attachments/assets/5daa0ed8-a300-48f9-a01c-f32ab89c3d61" alt="Theme 6"> |
+| <img src="https://github.com" alt="Theme 5"> | <img src="https://github.com" alt="Theme 6"> |
 
 </details>
 
 #### ⚡ Helper RF Online (PC)
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/2c555739-8722-48d1-8aa0-b502118e4554" alt="Helper — Settings" width="90%">
+  <img src="https://github.com" alt="Helper — Settings" width="90%">
 </p>
 
 <details>
 <summary><b>Show "Timings" and "Calibration" tabs</b></summary>
 <br>
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/26560ce7-430d-46bb-9a99-4ad7e6172313" alt="Helper — Timings" width="90%">
+  <img src="https://github.com" alt="Helper — Timings" width="90%">
 </p>
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/77d74453-1033-4f27-a07f-bdd049a3bdbf" alt="Helper — Calibration" width="90%">
+  <img src="https://github.com" alt="Helper — Calibration" width="90%">
 </p>
 </details>
 
@@ -135,4 +153,4 @@ A complete suite of utilities for **RF Online (VK Play)**:
 
 | PC Discovery & Connection | Controls, Settings & Timings |
 | :---: | :---: |
-| <img src="https://github.com/user-attachments/assets/f402f741-ab29-4ea1-85cd-896a0a8aa307" alt="PC Discovery"> | <img src="https://github.com/user-attachments/assets/19782f81-3042-40be-85b2-176947477854" alt="Mobile Controls"> |
+| <img src="https://github.com" alt="PC Discovery"> | <img src="https://github.com" alt="Mobile Controls"> |
